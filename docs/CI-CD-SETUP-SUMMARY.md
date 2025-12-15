@@ -23,7 +23,6 @@ Your big data processing project now has a production-grade CI/CD pipeline with 
 - **CODEOWNERS** - Code ownership and review requirements
 - **Pull Request Template** - Standardized PR format with checklist
 - **Issue Templates** - Bug reports, feature requests, infrastructure issues
-- **Dependabot Configuration** - Automated dependency updates
 
 ### Configuration & Documentation Files
 
@@ -307,7 +306,6 @@ aws s3 ls s3://your-mwaa-bucket/dags/
 - [x] `.github/workflows/release.yml`
 - [x] `.github/CODEOWNERS`
 - [x] `.github/pull_request_template.md`
-- [x] `.github/dependabot.yml`
 - [x] `.github/ISSUE_TEMPLATE/bug_report.md`
 - [x] `.github/ISSUE_TEMPLATE/feature_request.md`
 - [x] `.github/ISSUE_TEMPLATE/infrastructure.md`
